@@ -16,8 +16,8 @@
     "banner": {
         "active": true,
         "maxFlutterVersion": 30,
-        "title": "Получи новую рамку",
-        "text": "Подпишись на тгк и получи рамку Хэллоуин 2026",
+        "title": "Новая версия приложения",
+        "text": "Скачай apk в тгк",
         "image": "https://raw.githubusercontent.com/karlovm/aniblob/refs/heads/main/helloween.png",
         "action": "https://t.me/animixlib"
     }
