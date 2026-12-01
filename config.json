@@ -7,7 +7,7 @@
         "active": true,
         "maxFlutterVersion": 30,
         "cancellable": true,
-        "title": "Ваша версия приложения устарела",
+        "title": "ВАША ВЕРСИЯ ПРИЛОЖЕНИЯ УСТАРЕЛА",
         "text": "Чаты, манга, разные озвучки уже в новой версии. Проверьте, что помните пароль от аккаунта, и обновите приложение по инструкции. (Касается только Android пользователей, iOS обновляется через AppStore автоматически)",
         "image": "https://static.sobaka.ru/uploads/nsk/1.jpg",
         "action": "https://penis.news",
