@@ -5,13 +5,13 @@
     "bannerDaBlockId": "R-M-15231773-2",
     "notification": {
         "active": true,
-        "maxFlutterVersion": 17,
+        "maxFlutterVersion": 30,
         "cancellable": true,
-        "title": "Пора обновиться)",
-        "text": "В новой версии лучше работает плеер, появилиь категории и улучшилась стабильность работы. Обновитесь через ТГК анимикса или Google Play",
+        "title": "Ваша версия приложения устарела",
+        "text": "Чаты, манга, разные озвучки уже в новой версии. Проверьте, что помните пароль от аккаунта, и обновите приложение по инструкции. (Касается только Android пользователей, iOS обновляется через AppStore автоматически)",
         "image": "https://static.sobaka.ru/uploads/nsk/1.jpg",
-        "action": "https://t.me/animixlib",
-        "actionText": "Наш уютный уголок"
+        "action": "https://penis.news",
+        "actionText": "Скачать APK"
     },
     "banner": {
         "active": true,
